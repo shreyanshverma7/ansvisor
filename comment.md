@@ -1,0 +1,1 @@
+I've built this: #PR_NUMBER, tested on kind with and without a domain. It differs from the issue in three places, and the PR says why: the probes ask `GET /` because `/api/health` needs a signed-in user, the guide starts with building your own images because the ones on ghcr.io aren't public, and the CronJob turns the server's own daily run off.
